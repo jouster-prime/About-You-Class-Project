@@ -1,0 +1,64 @@
+/* Lance Bailey 9/10/25 Pretty About You style3.css */
+
+body {
+     margin: 0px;
+     background-image: linear-gradient(rgb(37, 37, 37), rgb(102, 113, 123));
+     font-family: 'Courier New', Courier, monospace;
+     background-color: grey;
+     backdrop-filter:inherit;
+}
+
+.headingpt1 {
+     list-style-type: none;
+     margin: 0;
+     padding: 0;
+     overflow: hidden;
+     background-image: url(images/carbon.jpeg);
+     background-size:cover;
+     border: solid 1.5px black;
+}
+
+.headingpt2 {
+     display: inline-block;
+     color: rgb(201, 201, 214);
+     text-align: center;
+     padding: 14px 16px;
+     text-decoration: none;
+}
+
+.title {
+     text-align: center;
+     color: azure;
+     padding: 20px;
+     text-shadow: 0px 0px 20px gray;
+}
+
+.subtitle {
+    text-align: center;
+     color: azure;
+}
+
+a:link,
+a:visited {
+     color: azure;
+}
+
+a:hover {
+     color: rgb(201, 201, 214);
+}
+
+.ufo {
+    width: 100px;
+  height: 100px;
+  position: relative;
+  animation-name: ufoflying;
+  animation-duration: 8s;
+  animation-iteration-count: infinite;
+  animation-delay: -6s;
+}
+
+@keyframes ufoflying {
+  0%   {left:-10%; top:110px;}
+  50%  {left:110%; top:0px;}
+  100% {left:100%; top:0px;}
+}
